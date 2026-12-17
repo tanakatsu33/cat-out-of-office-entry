@@ -1,0 +1,5 @@
+[![make.fun · u-geanvitor1-cat-s-out-of-office-aa7fccc5](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/tanakatsu33/cat-out-of-office-entry/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/tanakatsu33/cat-out-of-office-entry/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+
+A cat's out-of-office auto-reply: the keyboard nap that made your email 4,000 characters longer is explained, but breakfast still comes first. `main.ts` writes this single line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
